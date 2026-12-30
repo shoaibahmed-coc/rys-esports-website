@@ -142,6 +142,9 @@
     document.body.classList.toggle('bn', state.lang === 'bn');
     document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.getAttribute('data-i18n')); });
     document.querySelectorAll('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.getAttribute('data-i18n-html')); });
+    // Keep the language button label in sync after a toggle (not only at first load).
+    const langBtn = document.getElementById('langBtn');
+    if (langBtn) langBtn.textContent = state.lang === 'en' ? 'EN' : 'বাং';
   }
 
   function setLang(lang) {
