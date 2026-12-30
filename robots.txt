@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shoaibahmed-coc.github.io/rys-esports-website/sitemap.xml
