@@ -16,6 +16,7 @@
       nav_home: 'Home', nav_about: 'About', nav_tournaments: 'Tournaments', nav_efootball: 'eFootball', nav_golden: 'Golden Rule', nav_results: 'Results',
       nav_leaderboard: 'Leaderboard', nav_download: 'Download', nav_contact: 'Contact',
       hero_eyebrow: 'Official RYS Esports Club', hero_title: 'Compete. Conquer.', hero_title_em: 'Champion.',
+      hero_h1: 'RYS Esports Club', hero_h1_em: '— Free Fire & eFootball Tournaments',
       hero_lead: 'Free Fire and eFootball tournaments with real cash prizes, admin-verified results and a fair-play community run by Royal Youth Society.',
       btn_download: 'Download App', btn_explore: 'Explore Tournaments', btn_view_all: 'View all',
       stat_tournaments: 'Tournaments run', stat_players: 'Registered players', stat_prize: 'Prize pool', stat_categories: 'Game categories',
@@ -66,6 +67,7 @@
       nav_home: 'হোম', nav_about: 'পরিচিতি', nav_tournaments: 'টুর্নামেন্ট', nav_efootball: 'ইফুটবল', nav_golden: 'গোল্ডেন রুল', nav_results: 'ফলাফল',
       nav_leaderboard: 'লিডারবোর্ড', nav_download: 'ডাউনলোড', nav_contact: 'যোগাযোগ',
       hero_eyebrow: 'অফিসিয়াল RYS ইস্পোর্টস ক্লাব', hero_title: 'খেলো. জয় করো.', hero_title_em: 'চ্যাম্পিয়ন হও.',
+      hero_h1: 'RYS Esports Club', hero_h1_em: '— ফ্রি ফায়ার ও ইফুটবল টুর্নামেন্ট',
       hero_lead: 'রয়েল ইয়ুথ সোসাইটির আয়োজনে ফ্রি ফায়ার ও ইফুটবল টুর্নামেন্ট — আসল পুরস্কার, অ্যাডমিন-যাচাই করা ফলাফল এবং ফেয়ার-প্লে কমিউনিটি।',
       btn_download: 'অ্যাপ ডাউনলোড', btn_explore: 'টুর্নামেন্ট দেখুন', btn_view_all: 'সব দেখুন',
       stat_tournaments: 'টুর্নামেন্ট', stat_players: 'নিবন্ধিত প্লেয়ার', stat_prize: 'প্রাইজ পুল', stat_categories: 'গেম ক্যাটাগরি',
@@ -236,7 +238,8 @@
         <div class="wrap hero-grid">
           <div>
             <span class="eyebrow">${esc(t('hero_eyebrow'))}</span>
-            <h1>${esc(t('hero_title'))} <em>${esc(t('hero_title_em'))}</em></h1>
+            <h1>${esc(t('hero_h1'))} <em>${esc(t('hero_h1_em'))}</em></h1>
+            <p class="hero-slogan">${esc(t('hero_title'))} ${esc(t('hero_title_em'))}</p>
             <p class="lead">${esc(t('hero_lead'))}</p>
             <div class="cta-row">
               <a class="btn gold" href="#download">⬇ ${esc(t('btn_download'))}</a>

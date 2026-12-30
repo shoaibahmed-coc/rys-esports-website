@@ -13,12 +13,17 @@
   <meta property="og:site_name" content="RYS Esports Club" />
   <meta property="og:title" content="RYS Esports Club — Free Fire &amp; eFootball Tournaments" />
   <meta property="og:description" content="Compete. Conquer. Champion. Free Fire, eFootball and Golden Rule tournaments by Royal Youth Society." />
-  <meta property="og:image" content="assets/img/og-image.png" />
+  <meta property="og:image" content="https://shoaibahmed-coc.github.io/rys-esports-website/assets/img/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="RYS Esports Club emblem" />
   <meta property="og:url" content="https://shoaibahmed-coc.github.io/rys-esports-website/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="RYS Esports Club" />
   <meta name="twitter:description" content="Free Fire, eFootball and Golden Rule tournaments." />
-  <meta name="twitter:image" content="assets/img/og-image.png" />
+  <meta name="twitter:image" content="https://shoaibahmed-coc.github.io/rys-esports-website/assets/img/og-image.png" />
+  <meta name="twitter:image:alt" content="RYS Esports Club emblem" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
@@ -28,12 +33,35 @@
   {
     "@context": "https://schema.org",
     "@type": "SportsOrganization",
+    "@id": "https://shoaibahmed-coc.github.io/rys-esports-website/#organization",
     "name": "RYS Esports Club",
     "alternateName": "Royal Youth Society",
     "description": "Esports organization running Free Fire, eFootball and Golden Rule tournaments in Bangladesh.",
-    "logo": "assets/img/rys_emblem.png",
+    "logo": "https://shoaibahmed-coc.github.io/rys-esports-website/assets/img/rys_emblem.png",
     "url": "https://shoaibahmed-coc.github.io/rys-esports-website/",
-    "email": "topcoc104@gmail.com"
+    "email": "topcoc104@gmail.com",
+    "sameAs": [
+      "https://github.com/shoaibahmed-coc/rys-esports-apk",
+      "https://github.com/shoaibahmed-coc/rys-esports-website"
+    ],
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Royal Youth Society"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://shoaibahmed-coc.github.io/rys-esports-website/#website",
+    "name": "RYS Esports Club",
+    "url": "https://shoaibahmed-coc.github.io/rys-esports-website/",
+    "inLanguage": "en",
+    "publisher": {
+      "@id": "https://shoaibahmed-coc.github.io/rys-esports-website/#organization"
+    }
   }
   </script>
 </head>
@@ -63,7 +91,36 @@
     </div>
   </header>
 
-  <main id="main"></main>
+  <main id="main">
+    <!-- Static (no-JavaScript / crawler) fallback for the homepage. app.js replaces this
+         block with the full interactive page as soon as it loads — nothing is shown twice. -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Official RYS Esports Club</span>
+          <h1>RYS Esports Club <em>— Free Fire &amp; eFootball Tournaments</em></h1>
+          <p class="hero-slogan">Compete. Conquer. Champion.</p>
+          <p class="lead">RYS Esports Club is the competitive esports wing of Royal Youth Society (RYS). We run Free Fire, eFootball and Golden Rule tournaments with real cash prizes, admin-verified results and a fair-play community in Bangladesh.</p>
+          <div class="cta-row">
+            <a class="btn gold" href="#tournaments">Explore Tournaments</a>
+            <a class="btn ghost" href="#download">Download App</a>
+          </div>
+        </div>
+        <div class="hero-art"><div class="glow"></div><img src="assets/img/rys_emblem.png" alt="RYS Esports Club emblem" width="360" height="360" /></div>
+      </div>
+    </section>
+    <section>
+      <div class="wrap">
+        <div class="section-head"><div><h2>Tournaments by RYS Esports Club</h2><p>Free Fire, eFootball and Golden Rule competitions organised by Royal Youth Society.</p></div></div>
+        <div class="cards">
+          <div class="card"><div class="top-line"></div><h3>Free Fire Tournaments</h3><p>Solo, Duo, Squad and Clash Squad matches with entry fees paid safely from your RYS wallet and prizes credited automatically.</p></div>
+          <div class="card"><div class="top-line"></div><h3>eFootball Tournaments</h3><p>1v1 knockout and league eFootball events — register with your eFootball username and User ID, no Free Fire UID needed.</p></div>
+          <div class="card"><div class="top-line"></div><h3>Golden Rule Tournaments</h3><p>Organizer-defined Golden Rule events with custom rules, formats and prize pools announced by the RYS admin team.</p></div>
+        </div>
+        <p class="mt-20">See <a href="#tournaments">all RYS Esports Club tournaments</a>, check the <a href="#leaderboard">leaderboard</a>, or <a href="#download">download the RYS Esports Club Android app</a>.</p>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
     <div class="wrap">
